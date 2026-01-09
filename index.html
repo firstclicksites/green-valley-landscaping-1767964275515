@@ -1,0 +1,1389 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Green Valley Landscaping | Hoboken, NJ Landscaping Services</title>
+  <meta name="description" content="Green Valley Landscaping is a full-service landscaping company in Hoboken, NJ providing lawn care, garden design, hardscaping, and seasonal maintenance." />
+
+  <!-- Bulma -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bulma@0.9.4/css/bulma.min.css">
+  <!-- RemixIcon -->
+  <link href="https://cdn.jsdelivr.net/npm/remixicon@3.5.0/fonts/remixicon.css" rel="stylesheet">
+  <!-- Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Merriweather:wght@400;700&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+  <!-- AOS -->
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+
+  <style>
+    :root{
+      --brand-primary:#9f1239;
+      --brand-accent:#e11d48;
+      --brand-secondary:#f3f4f6;
+      --ink:#0b1220;
+      --muted:#5b6473;
+      --surface:#ffffff;
+      --surface-2:#f7f7fb;
+      --ring: rgba(225, 29, 72, .28);
+      --shadow: 0 18px 50px rgba(11, 18, 32, .18);
+      --shadow-soft: 0 10px 30px rgba(11, 18, 32, .12);
+      --radius: 18px;
+    }
+
+    html{ scroll-behavior:smooth; }
+    body{ margin:0;
+      font-family:"Source Sans 3", system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif;
+      color:var(--ink);
+      background: linear-gradient(180deg, #ffffff 0%, #fbfbff 40%, #ffffff 100%);
+      overflow-x:hidden; width: 100%; }
+    h1,h2,h3,h4{
+      font-family:"Merriweather", Georgia, serif;
+      letter-spacing:-0.02em;
+    }
+
+    /* Brand buttons */
+    .button.is-brand{
+      background: linear-gradient(135deg, var(--brand-primary), var(--brand-accent));
+      border: none;
+      color:#fff;
+      box-shadow: 0 12px 24px rgba(159, 18, 57, .22);
+      transition: transform .18s ease, box-shadow .18s ease, filter .18s ease;
+      min-height: 44px;
+      padding-left: 1.1rem;
+      padding-right: 1.1rem;
+      border-radius: 999px;
+    }
+    .button.is-brand:hover{
+      transform: translateY(-1px);
+      box-shadow: 0 18px 40px rgba(159, 18, 57, .28);
+      filter: saturate(1.05);
+      color:#fff;
+    }
+    .button.is-ghost{
+      background: rgba(255,255,255,.10);
+      border: 1px solid rgba(255,255,255,.28);
+      color:#fff;
+      backdrop-filter: blur(8px);
+      -webkit-backdrop-filter: blur(8px);
+      min-height: 44px;
+      border-radius: 999px;
+      transition: transform .18s ease, background .18s ease, border-color .18s ease;
+      padding-left: 1.1rem;
+      padding-right: 1.1rem;
+    }
+    .button.is-ghost:hover{
+      transform: translateY(-1px);
+      background: rgba(255,255,255,.16);
+      border-color: rgba(255,255,255,.40);
+      color:#fff;
+    }
+    .button.is-outline-brand{
+      background: #fff;
+      border: 1px solid rgba(159, 18, 57, .22);
+      color: var(--brand-primary);
+      min-height: 44px;
+      border-radius: 999px;
+      transition: transform .18s ease, box-shadow .18s ease, border-color .18s ease;
+    }
+    .button.is-outline-brand:hover{
+      transform: translateY(-1px);
+      box-shadow: 0 14px 30px rgba(11,18,32,.10);
+      border-color: rgba(159, 18, 57, .36);
+      color: var(--brand-primary);
+    }
+
+    /* Navbar */
+    .navbar{
+      background: rgba(255,255,255,.76);
+      backdrop-filter: blur(10px);
+      -webkit-backdrop-filter: blur(10px);
+      border-bottom: 1px solid rgba(11,18,32,.06);
+    }
+    .navbar.is-sticky{
+      position: sticky;
+      top: 0;
+      z-index: 50;
+    }
+    .navbar-item, .navbar-link{ font-weight: 600; color: #182033; }
+    .navbar-item:hover, .navbar-link:hover{ color: var(--brand-primary); background: transparent; }
+    .navbar-burger{ height: 3.25rem; width: 3.25rem; }
+    .navbar-burger span{ height:2px; }
+    .navbar-menu{
+      box-shadow: none;
+    }
+    @media (max-width: 1023px){
+      .navbar-menu{
+        background: rgba(255,255,255,.92);
+        backdrop-filter: blur(10px);
+        -webkit-backdrop-filter: blur(10px);
+        border-bottom: 1px solid rgba(11,18,32,.06);
+      }
+      .navbar-item{ padding: .9rem 1rem; }
+    }
+
+    /* Sections spacing */
+    .section-xl{ padding: 5rem 1.25rem; }
+    @media (min-width: 1024px){
+      .section-xl{ padding: 6.5rem 1.5rem; }
+    }
+
+    /* Hero */
+    .hero-premium{
+      position: relative;
+      min-height: 92vh;
+      display:flex;
+      align-items: stretch;
+      color:#fff;
+      overflow:hidden;
+    }
+    .hero-premium .hero-bg{
+      position:absolute;
+      inset:0;
+      background:
+        linear-gradient(120deg, rgba(11,18,32,.82) 0%, rgba(11,18,32,.64) 55%, rgba(159,18,57,.40) 100%),
+        url('https://res.cloudinary.com/dc7zm5vn6/image/upload/v1767964040/fcsuploads/photo-green-valley-landscaping-1767964040534-0.png');
+      background-size: cover;
+      background-position: center;
+      transform: scale(1.02);
+    }
+    .hero-premium .hero-content{
+      position:relative;
+      width:100%;
+      display:flex;
+      align-items:center;
+    }
+    .hero-kicker{
+      display:inline-flex;
+      align-items:center;
+      gap:.5rem;
+      padding:.45rem .75rem;
+      border-radius: 999px;
+      background: rgba(255,255,255,.10);
+      border: 1px solid rgba(255,255,255,.22);
+      backdrop-filter: blur(10px);
+      -webkit-backdrop-filter: blur(10px);
+      font-weight: 600;
+      color: rgba(255,255,255,.94);
+    }
+    .hero-title{
+      font-size: clamp(2.1rem, 4.2vw, 3.4rem);
+      line-height: 1.06;
+      margin-top: .9rem;
+      margin-bottom: .9rem;
+      color:#fff;
+    }
+    .hero-subtitle{
+      font-size: 1.1rem;
+      color: rgba(255,255,255,.90);
+      max-width: 48ch;
+    }
+    .hero-card{
+      margin-top: 1.2rem;
+      border-radius: var(--radius);
+      background: rgba(255,255,255,.10);
+      border: 1px solid rgba(255,255,255,.18);
+      backdrop-filter: blur(10px);
+      -webkit-backdrop-filter: blur(10px);
+      box-shadow: 0 18px 60px rgba(0,0,0,.28);
+    }
+    .trust-badges{
+      display:grid;
+      grid-template-columns: 1fr;
+      gap:.75rem;
+    }
+    @media (min-width: 768px){
+      .trust-badges{ grid-template-columns: repeat(3, 1fr); }
+    }
+    .trust-pill{
+      display:flex;
+      align-items:center;
+      gap:.7rem;
+      padding: .85rem .9rem;
+      border-radius: 14px;
+      background: rgba(255,255,255,.10);
+      border: 1px solid rgba(255,255,255,.18);
+      min-height: 56px;
+    }
+    .trust-pill .icon-wrap{
+      height: 38px;
+      width: 38px;
+      border-radius: 12px;
+      display:grid;
+      place-items:center;
+      background: rgba(225,29,72,.18);
+      border: 1px solid rgba(225,29,72,.28);
+      color:#fff;
+      flex: 0 0 auto;
+    }
+    .trust-pill .label{
+      font-weight: 700;
+      color: rgba(255,255,255,.95);
+      line-height:1.1;
+    }
+    .trust-pill .meta{
+      font-size: .95rem;
+      color: rgba(255,255,255,.82);
+      line-height:1.1;
+    }
+
+    /* Cards */
+    .lift-card{
+      border-radius: var(--radius);
+      border: 1px solid rgba(11,18,32,.08);
+      box-shadow: 0 12px 30px rgba(11,18,32,.08);
+      transition: transform .18s ease, box-shadow .18s ease, border-color .18s ease;
+      overflow:hidden;
+      background: #fff;
+    }
+    .lift-card:hover{
+      transform: translateY(-4px);
+      box-shadow: var(--shadow-soft);
+      border-color: rgba(159, 18, 57, .18);
+    }
+    .service-icon{
+      height: 44px;
+      width: 44px;
+      border-radius: 14px;
+      display:grid;
+      place-items:center;
+      background: linear-gradient(135deg, rgba(159,18,57,.10), rgba(225,29,72,.08));
+      border: 1px solid rgba(159,18,57,.16);
+      color: var(--brand-primary);
+      margin-bottom: .75rem;
+    }
+    .soft-muted{ color: var(--muted); }
+    .list-check li{
+      display:flex;
+      gap:.55rem;
+      align-items:flex-start;
+      margin-bottom: .5rem;
+      color:#2a3347;
+    }
+    .list-check i{
+      color: var(--brand-accent);
+      margin-top: .15rem;
+      flex: 0 0 auto;
+    }
+
+    /* Split image */
+    .image-frame{
+      border-radius: calc(var(--radius) + 6px);
+      overflow:hidden;
+      position:relative;
+      box-shadow: var(--shadow);
+      border: 1px solid rgba(255,255,255,.40);
+      background: #0b1220;
+    }
+    .image-frame img{
+      width:100%;
+      height:100%;
+      object-fit: cover;
+      display:block;
+    }
+    .image-frame .sheen{
+      position:absolute;
+      inset:0;
+      background: radial-gradient(1200px 600px at 20% 0%, rgba(225,29,72,.18), transparent 55%),
+                  linear-gradient(180deg, rgba(11,18,32,.20), rgba(11,18,32,.35));
+      pointer-events:none;
+    }
+
+    /* Stats */
+    .stat-grid{
+      display:grid;
+      grid-template-columns: 1fr;
+      gap: .9rem;
+      margin-top: 1.25rem;
+    }
+    @media (min-width: 768px){
+      .stat-grid{ grid-template-columns: repeat(2, 1fr); }
+    }
+    .stat{
+      border-radius: 16px;
+      padding: 1.1rem 1rem;
+      background: linear-gradient(180deg, #ffffff, #fbfbff);
+      border: 1px solid rgba(11,18,32,.08);
+      box-shadow: 0 12px 26px rgba(11,18,32,.06);
+    }
+    .stat .value{
+      font-family:"Merriweather", Georgia, serif;
+      font-weight: 700;
+      font-size: 1.35rem;
+      color: #111a2b;
+      letter-spacing:-0.02em;
+    }
+    .stat .key{
+      color: var(--muted);
+      font-weight: 600;
+      margin-top: .1rem;
+    }
+
+    /* Reviews */
+    .stars{
+      display:flex;
+      gap:.15rem;
+      color: #f59e0b; /* accessible amber */
+    }
+    .quote{
+      font-size: 1.03rem;
+      color:#1e2638;
+    }
+    .review-meta{
+      margin-top: .9rem;
+      display:flex;
+      align-items:center;
+      justify-content:space-between;
+      gap:.75rem;
+      color: var(--muted);
+      font-weight: 600;
+      flex-wrap: wrap;
+    }
+
+    /* Gallery */
+    .gallery-grid{
+      display:grid;
+      grid-template-columns: 1fr;
+      gap: 1rem;
+    }
+    @media (min-width: 768px){
+      .gallery-grid{ grid-template-columns: repeat(2, 1fr); }
+    }
+    @media (min-width: 1024px){
+      .gallery-grid{ grid-template-columns: repeat(3, 1fr); }
+    }
+    .gallery-tile{
+      border-radius: var(--radius);
+      overflow:hidden;
+      border: 1px solid rgba(11,18,32,.08);
+      box-shadow: 0 12px 30px rgba(11,18,32,.08);
+      background:#0b1220;
+      position:relative;
+      min-height: 220px;
+    }
+    .gallery-tile img{
+      width:100%;
+      height:100%;
+      object-fit: cover;
+      display:block;
+      transform: scale(1.02);
+      transition: transform .35s ease;
+    }
+    .gallery-tile:hover img{ transform: scale(1.06); }
+    .gallery-tile::after{
+      content:"";
+      position:absolute;
+      inset:0;
+      background: linear-gradient(180deg, rgba(11,18,32,.08) 0%, rgba(11,18,32,.18) 50%, rgba(11,18,32,.35) 100%);
+      pointer-events:none;
+    }
+
+    /* FAQ */
+    .faq-item{
+      border-radius: var(--radius);
+      border: 1px solid rgba(11,18,32,.08);
+      background:#fff;
+      box-shadow: 0 10px 26px rgba(11,18,32,.06);
+      overflow:hidden;
+    }
+    .faq-summary{
+      cursor:pointer;
+      padding: 1.05rem 1rem;
+      display:flex;
+      align-items:flex-start;
+      justify-content:space-between;
+      gap:1rem;
+      font-weight: 700;
+      color:#172034;
+    }
+    .faq-summary .chev{
+      color: var(--brand-primary);
+      margin-top: .2rem;
+      flex: 0 0 auto;
+      transition: transform .2s ease;
+    }
+    details[open] .faq-summary .chev{ transform: rotate(180deg); }
+    .faq-body{ padding: 0 1rem 1.05rem 1rem;
+      color: var(--muted);
+      line-height: 1.6; width: 100%; }
+
+    /* Contact */
+    .contact-shell{
+      border-radius: calc(var(--radius) + 6px);
+      background: radial-gradient(1200px 400px at 15% 10%, rgba(225,29,72,.12), transparent 60%),
+                  linear-gradient(180deg, #0b1220 0%, #0b1220 100%);
+      color:#fff;
+      border: 1px solid rgba(255,255,255,.10);
+      box-shadow: 0 22px 70px rgba(11,18,32,.35);
+      overflow:hidden;
+    }
+    .contact-shell a{ color:#fff; text-decoration: underline; text-decoration-color: rgba(255,255,255,.35); }
+    .contact-shell a:hover{ text-decoration-color: rgba(255,255,255,.65); }
+    .contact-card{
+      background: rgba(255,255,255,.08);
+      border: 1px solid rgba(255,255,255,.12);
+      border-radius: var(--radius);
+      padding: 1rem;
+    }
+    .input, .textarea{
+      border-radius: 14px;
+      border: 1px solid rgba(11,18,32,.10);
+      min-height: 44px;
+      box-shadow: none;
+    }
+    .input:focus, .textarea:focus{
+      border-color: rgba(225,29,72,.55);
+      box-shadow: 0 0 0 4px var(--ring);
+    }
+
+    /* Footer */
+    .footer{
+      background: #070c16;
+      color: rgba(255,255,255,.86);
+      padding: 3rem 1.25rem;
+    }
+    .footer a{ color: rgba(255,255,255,.90); }
+    .footer a:hover{ color:#fff; text-decoration: underline; }
+    .divider{
+      height:1px;
+      background: rgba(255,255,255,.10);
+      margin: 1.5rem 0;
+    }
+
+    /* Accessibility helpers */
+    .skip-link{
+      position:absolute;
+      left:-9999px;
+      top:auto;
+      width:1px;
+      height:1px;
+      overflow:hidden;
+    }
+    .skip-link:focus{
+      left: 1rem;
+      top: 1rem;
+      width:auto;
+      height:auto;
+      padding:.6rem .9rem;
+      background:#fff;
+      color:#000;
+      z-index:100;
+      border-radius: 999px;
+      box-shadow: 0 14px 40px rgba(0,0,0,.18);
+    }
+  </style>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body style="width: 100%;">
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- Header -->
+  <header class="navbar is-sticky" role="banner" aria-label="Primary navigation">
+    <div class="container">
+      <div class="navbar-brand">
+        <a class="navbar-item" href="#top" aria-label="Green Valley Landscaping home">
+          <img src="https://res.cloudinary.com/dc7zm5vn6/image/upload/v1767964038/fcsuploads/photo-green-valley-landscaping-1767964037240-0.png" alt="Green Valley Landscaping logo" style="height:44px; width:auto;">
+        </a>
+
+        <a role="button" class="navbar-burger" aria-label="menu" aria-expanded="false" data-target="navMenu">
+          <span aria-hidden="true"></span>
+          <span aria-hidden="true"></span>
+          <span aria-hidden="true"></span>
+        </a>
+      </div>
+
+      <div id="navMenu" class="navbar-menu">
+        <div class="navbar-end">
+          <a class="navbar-item" href="#services">Services</a>
+          <a class="navbar-item" href="#about">Why Us</a>
+          <a class="navbar-item" href="#reviews">Reviews</a>
+          <a class="navbar-item" href="#gallery">Gallery</a>
+          <a class="navbar-item" href="#faq">FAQ</a>
+          <a class="navbar-item" href="#contact">Contact</a>
+
+          <div class="navbar-item">
+            <div class="buttons">
+              <a class="button is-brand" href="#contact" aria-label="Get a quote">
+                <span class="icon"><i class="ri-leaf-line" aria-hidden="true"></i></span>
+                <span>Get Quote</span>
+              </a>
+              <a class="button is-outline-brand" href="mailto:robert@greenvalleydemo.com" aria-label="Email Green Valley Landscaping">
+                <span class="icon"><i class="ri-mail-send-line" aria-hidden="true"></i></span>
+                <span>Email</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- Hero -->
+    <section id="top" class="hero-premium" aria-label="Hero">
+      <div class="hero-bg" aria-hidden="true"></div>
+
+      <div class="hero-content">
+        <div class="container">
+          <div class="columns is-vcentered is-variable is-7">
+            <div class="column is-7" data-aos="fade-up">
+              <span class="hero-kicker">
+                <i class="ri-map-pin-2-line" aria-hidden="true"></i>
+                Hoboken, NJ Landscaping • Lawn Care • Hardscaping
+              </span>
+
+              <h1 class="hero-title">
+                A yard you’ll love coming home to—kept tidy, designed with care, built to last.
+              </h1>
+
+              <p class="hero-subtitle">
+                Green Valley Landscaping is a full-service landscaping company providing lawn care, garden design,
+                hardscaping, and seasonal maintenance—so your outdoor space stays welcoming in every season.
+              </p>
+
+              <div class="buttons mt-5">
+                <a class="button is-brand" href="#contact" aria-label="Get a quote from Green Valley Landscaping">
+                  <span class="icon"><i class="ri-quill-pen-line" aria-hidden="true"></i></span>
+                  <span>Request a Quote</span>
+                </a>
+                <a class="button is-ghost" href="#services" aria-label="Explore services">
+                  <span class="icon"><i class="ri-arrow-right-line" aria-hidden="true"></i></span>
+                  <span>Explore Services</span>
+                </a>
+              </div>
+
+              <div class="hero-card p-4 mt-5" data-aos="fade-up" data-aos-delay="120" aria-label="Trust badges">
+                <div class="trust-badges">
+                  <div class="trust-pill">
+                    <div class="icon-wrap"><i class="ri-shield-check-line" aria-hidden="true"></i></div>
+                    <div>
+                      <div class="label">Licensed & Insured</div>
+                      <div class="meta">Confidence from day one</div>
+                    </div>
+                  </div>
+                  <div class="trust-pill">
+                    <div class="icon-wrap"><i class="ri-time-line" aria-hidden="true"></i></div>
+                    <div>
+                      <div class="label">On-Time, Clear Updates</div>
+                      <div class="meta">Friendly, proactive communication</div>
+                    </div>
+                  </div>
+                  <div class="trust-pill">
+                    <div class="icon-wrap"><i class="ri-star-smile-line" aria-hidden="true"></i></div>
+                    <div>
+                      <div class="label">Detail-First Finish</div>
+                      <div class="meta">Crisp edges, clean lines</div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="column is-5" data-aos="fade-left" data-aos-delay="80">
+              <div class="lift-card" style="border-radius: calc(var(--radius) + 8px); overflow:hidden; background: rgba(255,255,255,.08); border: 1px solid rgba(255,255,255,.16);">
+                <div class="p-5">
+                  <div class="is-flex is-align-items-center is-justify-content-space-between">
+                    <div>
+                      <p class="has-text-white has-text-weight-bold" style="font-family:Merriweather, Georgia, serif; font-size:1.25rem; margin-bottom:.2rem;">
+                        Seasonal maintenance made simple
+                      </p>
+                      <p class="has-text-white" style="opacity:.86; margin:0;">
+                        Lawn, beds, hardscape—one team for it all.
+                      </p>
+                    </div>
+                    <span class="icon is-large has-text-white" aria-hidden="true" style="opacity:.9;">
+                      <i class="ri-plant-line ri-2x"></i>
+                    </span>
+                  </div>
+
+                  <div class="content mt-4" style="color: rgba(255,255,255,.92);">
+                    <ul style="margin-left: 1.1rem;">
+                      <li>Clean, consistent routine care</li>
+                      <li>Design-forward garden upgrades</li>
+                      <li>Patios and hardscaping that feel “finished”</li>
+                      <li>Seasonal support (including snow removal)</li>
+                    </ul>
+                  </div>
+
+                  <div class="buttons mt-5">
+                    <a class="button is-ghost is-fullwidth" href="#contact" aria-label="Contact to get started">
+                      <span class="icon"><i class="ri-calendar-check-line" aria-hidden="true"></i></span>
+                      <span>Check Availability</span>
+                    </a>
+                  </div>
+
+                  <p class="has-text-white mt-3" style="opacity:.80; font-size:.95rem;">
+                    Hours: Monday–Friday 7:00am–5:00pm • Saturday 8:00am–3:00pm • Sunday Closed (Seasonal hours may vary)
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- Trust Bar -->
+    <section class="section-xl" style="background: var(--brand-secondary);" aria-label="Trust points">
+      <div class="container">
+        <div class="columns is-variable is-6 is-vcentered">
+          <div class="column is-5" data-aos="fade-up">
+            <h2 class="title is-3" style="margin-bottom:.75rem;">A friendly crew. A polished result.</h2>
+            <p class="soft-muted" style="font-size:1.08rem; line-height:1.7;">
+              If you want playful curb appeal without the chaos, you’re in the right place.
+              We keep the process simple: listen, recommend, then deliver clean work you can see immediately.
+            </p>
+          </div>
+
+          <div class="column is-7" data-aos="fade-up" data-aos-delay="100">
+            <div class="columns is-mobile is-multiline is-variable is-3">
+              <div class="column is-12-mobile is-6-tablet">
+                <div class="lift-card p-4">
+                  <div class="is-flex is-align-items-flex-start" style="gap:.85rem;">
+                    <div class="service-icon" aria-hidden="true"><i class="ri-checkbox-circle-line ri-lg"></i></div>
+                    <div>
+                      <p class="has-text-weight-bold" style="margin-bottom:.25rem;">Clear scope, clean execution</p>
+                      <p class="soft-muted" style="margin:0;">No guesswork—just tidy, consistent results.</p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="column is-12-mobile is-6-tablet">
+                <div class="lift-card p-4">
+                  <div class="is-flex is-align-items-flex-start" style="gap:.85rem;">
+                    <div class="service-icon" aria-hidden="true"><i class="ri-leaf-line ri-lg"></i></div>
+                    <div>
+                      <p class="has-text-weight-bold" style="margin-bottom:.25rem;">Design that feels natural</p>
+                      <p class="soft-muted" style="margin:0;">Planting + layout choices that fit your home.</p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="column is-12-mobile is-6-tablet">
+                <div class="lift-card p-4">
+                  <div class="is-flex is-align-items-flex-start" style="gap:.85rem;">
+                    <div class="service-icon" aria-hidden="true"><i class="ri-hammer-line ri-lg"></i></div>
+                    <div>
+                      <p class="has-text-weight-bold" style="margin-bottom:.25rem;">Hardscapes that last</p>
+                      <p class="soft-muted" style="margin:0;">Patios and edges with a finished look.</p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="column is-12-mobile is-6-tablet">
+                <div class="lift-card p-4">
+                  <div class="is-flex is-align-items-flex-start" style="gap:.85rem;">
+                    <div class="service-icon" aria-hidden="true"><i class="ri-snowy-line ri-lg"></i></div>
+                    <div>
+                      <p class="has-text-weight-bold" style="margin-bottom:.25rem;">Season-ready support</p>
+                      <p class="soft-muted" style="margin:0;">Maintenance that keeps up with the calendar.</p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- Services -->
+    <section id="services" class="section-xl" aria-label="Services">
+      <div class="container">
+        <div class="has-text-centered" data-aos="fade-up">
+          <h2 class="title is-2">Services that transform outdoor space—without the overwhelm</h2>
+          <p class="subtitle is-5 soft-muted" style="max-width: 72ch; margin: .75rem auto 0;">
+            Choose the help you need today, and keep the option to expand later. From crisp weekly care to design and hardscaping, we cover it.
+          </p>
+        </div>
+
+        <div class="columns is-multiline is-variable is-5 mt-6">
+          <!-- Lawn Mowing -->
+          <div class="column is-12-mobile is-6-tablet is-4-desktop" data-aos="fade-up">
+            <article class="lift-card p-5">
+              <div class="service-icon" aria-hidden="true"><i class="ri-scissors-cut-line ri-lg"></i></div>
+              <h3 class="title is-5" style="margin-bottom:.4rem;">Lawn Mowing</h3>
+              <p class="soft-muted" style="line-height:1.65;">
+                Keep your lawn looking sharp with consistent cuts and a tidy finish that makes the whole property feel cared for.
+              </p>
+              <ul class="list-check mt-4" aria-label="Lawn mowing features">
+                <li><i class="ri-check-line" aria-hidden="true"></i><span>Clean edging for a crisp outline</span></li>
+                <li><i class="ri-check-line" aria-hidden="true"></i><span>Clippings managed for a neat look</span></li>
+                <li><i class="ri-check-line" aria-hidden="true"></i><span>Consistent visits that keep growth in check</span></li>
+              </ul>
+            </article>
+          </div>
+
+          <!-- Garden Design -->
+          <div class="column is-12-mobile is-6-tablet is-4-desktop" data-aos="fade-up" data-aos-delay="60">
+            <article class="lift-card p-5">
+              <div class="service-icon" aria-hidden="true"><i class="ri-seedling-line ri-lg"></i></div>
+              <h3 class="title is-5" style="margin-bottom:.4rem;">Garden Design</h3>
+              <p class="soft-muted" style="line-height:1.65;">
+                Add personality and color with a garden layout that feels playful, balanced, and easy to maintain over time.
+              </p>
+              <ul class="list-check mt-4" aria-label="Garden design features">
+                <li><i class="ri-check-line" aria-hidden="true"></i><span>Thoughtful plant placement and flow</span></li>
+                <li><i class="ri-check-line" aria-hidden="true"></i><span>Layering for texture and seasonal interest</span></li>
+                <li><i class="ri-check-line" aria-hidden="true"></i><span>Clean bed lines that elevate the whole yard</span></li>
+              </ul>
+            </article>
+          </div>
+
+          <!-- Mulching -->
+          <div class="column is-12-mobile is-6-tablet is-4-desktop" data-aos="fade-up" data-aos-delay="120">
+            <article class="lift-card p-5">
+              <div class="service-icon" aria-hidden="true"><i class="ri-drop-line ri-lg"></i></div>
+              <h3 class="title is-5" style="margin-bottom:.4rem;">Mulching</h3>
+              <p class="soft-muted" style="line-height:1.65;">
+                Refresh your beds for a cleaner, finished look while helping regulate moisture and reduce weeds.
+              </p>
+              <ul class="list-check mt-4" aria-label="Mulching features">
+                <li><i class="ri-check-line" aria-hidden="true"></i><span>Bed cleanup and tidy borders</span></li>
+                <li><i class="ri-check-line" aria-hidden="true"></i><span>Even spread for a uniform finish</span></li>
+                <li><i class="ri-check-line" aria-hidden="true"></i><span>Boosts curb appeal instantly</span></li>
+              </ul>
+            </article>
+          </div>
+
+          <!-- Tree Trimming -->
+          <div class="column is-12-mobile is-6-tablet is-4-desktop" data-aos="fade-up">
+            <article class="lift-card p-5">
+              <div class="service-icon" aria-hidden="true"><i class="ri-sparkling-2-line ri-lg"></i></div>
+              <h3 class="title is-5" style="margin-bottom:.4rem;">Tree Trimming</h3>
+              <p class="soft-muted" style="line-height:1.65;">
+                Shape and clean up trees for a healthier look and better light—while keeping your space feeling open.
+              </p>
+              <ul class="list-check mt-4" aria-label="Tree trimming features">
+                <li><i class="ri-check-line" aria-hidden="true"></i><span>Remove overgrowth and clutter</span></li>
+                <li><i class="ri-check-line" aria-hidden="true"></i><span>Improve canopy shape and balance</span></li>
+                <li><i class="ri-check-line" aria-hidden="true"></i><span>Clean finish and debris removal</span></li>
+              </ul>
+            </article>
+          </div>
+
+          <!-- Patio Installation -->
+          <div class="column is-12-mobile is-6-tablet is-4-desktop" data-aos="fade-up" data-aos-delay="60">
+            <article class="lift-card p-5">
+              <div class="service-icon" aria-hidden="true"><i class="ri-layout-masonry-line ri-lg"></i></div>
+              <h3 class="title is-5" style="margin-bottom:.4rem;">Patio Installation</h3>
+              <p class="soft-muted" style="line-height:1.65;">
+                Create a comfortable outdoor “room” for relaxing and hosting—with materials and lines that feel intentional.
+              </p>
+              <ul class="list-check mt-4" aria-label="Patio installation features">
+                <li><i class="ri-check-line" aria-hidden="true"></i><span>Defined edges for a refined look</span></li>
+                <li><i class="ri-check-line" aria-hidden="true"></i><span>Balanced layout for furniture flow</span></li>
+                <li><i class="ri-check-line" aria-hidden="true"></i><span>Pairs beautifully with planting upgrades</span></li>
+              </ul>
+            </article>
+          </div>
+
+          <!-- Snow Removal -->
+          <div class="column is-12-mobile is-6-tablet is-4-desktop" data-aos="fade-up" data-aos-delay="120">
+            <article class="lift-card p-5">
+              <div class="service-icon" aria-hidden="true"><i class="ri-snowy-line ri-lg"></i></div>
+              <h3 class="title is-5" style="margin-bottom:.4rem;">Snow Removal</h3>
+              <p class="soft-muted" style="line-height:1.65;">
+                Seasonal help to keep access points clear and the property safer when winter hits.
+              </p>
+              <ul class="list-check mt-4" aria-label="Snow removal features">
+                <li><i class="ri-check-line" aria-hidden="true"></i><span>Driveway and walkway clearing</span></li>
+                <li><i class="ri-check-line" aria-hidden="true"></i><span>Focus on safe, usable paths</span></li>
+                <li><i class="ri-check-line" aria-hidden="true"></i><span>Seasonal coverage (hours may vary)</span></li>
+              </ul>
+            </article>
+          </div>
+        </div>
+
+        <!-- Service imagery strip -->
+        <div class="columns is-variable is-4 mt-6" data-aos="fade-up">
+          <div class="column">
+            <div class="gallery-tile" style="min-height: 180px;">
+              <img src="https://res.cloudinary.com/dc7zm5vn6/image/upload/v1767964041/fcsuploads/photo-green-valley-landscaping-1767964042029-0.png" alt="Landscaping work detail photo">
+            </div>
+          </div>
+          <div class="column">
+            <div class="gallery-tile" style="min-height: 180px;">
+              <img src="https://res.cloudinary.com/dc7zm5vn6/image/upload/v1767964042/fcsuploads/photo-green-valley-landscaping-1767964043422-1.png" alt="Garden and landscaping photo">
+            </div>
+          </div>
+          <div class="column">
+            <div class="gallery-tile" style="min-height: 180px;">
+              <img src="https://res.cloudinary.com/dc7zm5vn6/image/upload/v1767964044/fcsuploads/photo-green-valley-landscaping-1767964044889-2.png" alt="Hardscaping and outdoor space photo">
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About / Why Us + Stats -->
+    <section id="about" class="section-xl" style="background: var(--surface-2);" aria-label="About Green Valley Landscaping">
+      <div class="container">
+        <div class="columns is-variable is-7 is-vcentered">
+          <div class="column is-6" data-aos="fade-right">
+            <div class="image-frame">
+              <img src="https://res.cloudinary.com/dc7zm5vn6/image/upload/v1767964047/fcsuploads/photo-green-valley-landscaping-1767964048129-0.png" alt="Green Valley Landscaping team and work scene">
+              <div class="sheen" aria-hidden="true"></div>
+            </div>
+          </div>
+
+          <div class="column is-6" data-aos="fade-up">
+            <h2 class="title is-2" style="margin-bottom:.75rem;">Your outdoor space, upgraded—step by step</h2>
+            <p class="soft-muted" style="font-size:1.08rem; line-height:1.75;">
+              We’re Green Valley Landscaping—a full-service team that keeps lawns crisp, gardens joyful,
+              and hardscapes cleanly executed. Whether you want ongoing maintenance or a fresh design direction,
+              we make the experience approachable and the results unmistakable.
+            </p>
+
+            <div class="columns is-multiline is-variable is-4 mt-5">
+              <div class="column is-12">
+                <div class="lift-card p-5">
+                  <div class="is-flex is-align-items-flex-start" style="gap:.9rem;">
+                    <div class="service-icon" aria-hidden="true"><i class="ri-chat-smile-2-line ri-lg"></i></div>
+                    <div>
+                      <p class="has-text-weight-bold" style="margin-bottom:.35rem;">Playful & friendly—still professional</p>
+                      <p class="soft-muted" style="margin:0; line-height:1.7;">
+                        You’ll get clear updates, simple next steps, and work that looks clean from the curb and close up.
+                      </p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="stat-grid" aria-label="Stats">
+              <div class="stat" data-aos="fade-up" data-aos-delay="60">
+                <div class="value"><i class="ri-calendar-line" aria-hidden="true"></i> Seasonal</div>
+                <div class="key">Maintenance plans</div>
+              </div>
+              <div class="stat" data-aos="fade-up" data-aos-delay="100">
+                <div class="value"><i class="ri-tools-line" aria-hidden="true"></i> Full-service</div>
+                <div class="key">Lawn + garden + hardscape</div>
+              </div>
+              <div class="stat" data-aos="fade-up" data-aos-delay="140">
+                <div class="value"><i class="ri-home-8-line" aria-hidden="true"></i> Residential-first</div>
+                <div class="key">Curb appeal focus</div>
+              </div>
+              <div class="stat" data-aos="fade-up" data-aos-delay="180">
+                <div class="value"><i class="ri-map-pin-time-line" aria-hidden="true"></i> Hoboken, NJ</div>
+                <div class="key">Local service</div>
+              </div>
+            </div>
+
+            <div class="buttons mt-5">
+              <a class="button is-brand" href="#contact">
+                <span class="icon"><i class="ri-send-plane-2-line" aria-hidden="true"></i></span>
+                <span>Tell Us What You Need</span>
+              </a>
+              <a class="button is-outline-brand" href="#gallery">
+                <span class="icon"><i class="ri-image-2-line" aria-hidden="true"></i></span>
+                <span>See Recent Work</span>
+              </a>
+            </div>
+
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Reviews -->
+    <section id="reviews" class="section-xl" aria-label="Testimonials">
+      <div class="container">
+        <div class="has-text-centered" data-aos="fade-up">
+          <h2 class="title is-2">Loved by homeowners who want it done right</h2>
+          <p class="subtitle is-5 soft-muted" style="max-width: 70ch; margin: .75rem auto 0;">
+            A clean finish is the difference between “okay” and “wow.” Here’s the kind of experience we aim for—every visit.
+          </p>
+        </div>
+
+        <div class="columns is-variable is-5 mt-6">
+          <div class="column" data-aos="fade-up">
+            <article class="lift-card p-5">
+              <div class="is-flex is-align-items-center is-justify-content-space-between mb-3">
+                <div class="stars" aria-label="5 star rating">
+                  <i class="ri-star-fill" aria-hidden="true"></i>
+                  <i class="ri-star-fill" aria-hidden="true"></i>
+                  <i class="ri-star-fill" aria-hidden="true"></i>
+                  <i class="ri-star-fill" aria-hidden="true"></i>
+                  <i class="ri-star-fill" aria-hidden="true"></i>
+                </div>
+                <span class="tag" style="background: rgba(159,18,57,.08); color: var(--brand-primary); border: 1px solid rgba(159,18,57,.18); border-radius: 999px;">
+                  Crisp finish
+                </span>
+              </div>
+              <p class="quote">“The lawn and beds looked instantly sharper. Clean edges, neat lines, and the whole yard felt refreshed.”</p>
+              <div class="review-meta">
+                <span><i class="ri-user-3-line" aria-hidden="true"></i> Homeowner</span>
+                <span><i class="ri-map-pin-2-line" aria-hidden="true"></i> Hoboken, NJ</span>
+              </div>
+            </article>
+          </div>
+
+          <div class="column" data-aos="fade-up" data-aos-delay="80">
+            <article class="lift-card p-5">
+              <div class="is-flex is-align-items-center is-justify-content-space-between mb-3">
+                <div class="stars" aria-label="5 star rating">
+                  <i class="ri-star-fill" aria-hidden="true"></i>
+                  <i class="ri-star-fill" aria-hidden="true"></i>
+                  <i class="ri-star-fill" aria-hidden="true"></i>
+                  <i class="ri-star-fill" aria-hidden="true"></i>
+                  <i class="ri-star-fill" aria-hidden="true"></i>
+                </div>
+                <span class="tag" style="background: rgba(159,18,57,.08); color: var(--brand-primary); border: 1px solid rgba(159,18,57,.18); border-radius: 999px;">
+                  Easy process
+                </span>
+              </div>
+              <p class="quote">“Communication was straightforward and friendly. The recommendations made the yard feel more welcoming.”</p>
+              <div class="review-meta">
+                <span><i class="ri-user-3-line" aria-hidden="true"></i> Homeowner</span>
+                <span><i class="ri-map-pin-2-line" aria-hidden="true"></i> NJ</span>
+              </div>
+            </article>
+          </div>
+
+          <div class="column" data-aos="fade-up" data-aos-delay="160">
+            <article class="lift-card p-5">
+              <div class="is-flex is-align-items-center is-justify-content-space-between mb-3">
+                <div class="stars" aria-label="5 star rating">
+                  <i class="ri-star-fill" aria-hidden="true"></i>
+                  <i class="ri-star-fill" aria-hidden="true"></i>
+                  <i class="ri-star-fill" aria-hidden="true"></i>
+                  <i class="ri-star-fill" aria-hidden="true"></i>
+                  <i class="ri-star-fill" aria-hidden="true"></i>
+                </div>
+                <span class="tag" style="background: rgba(159,18,57,.08); color: var(--brand-primary); border: 1px solid rgba(159,18,57,.18); border-radius: 999px;">
+                  Looks finished
+                </span>
+              </div>
+              <p class="quote">“Everything looked intentional—like the outdoor space finally matched the home. Super clean results.”</p>
+              <div class="review-meta">
+                <span><i class="ri-user-3-line" aria-hidden="true"></i> Homeowner</span>
+                <span><i class="ri-map-pin-2-line" aria-hidden="true"></i> Hoboken area</span>
+              </div>
+            </article>
+          </div>
+        </div>
+
+        <div class="has-text-centered mt-6" data-aos="fade-up">
+          <a class="button is-outline-brand" href="#contact">
+            <span class="icon"><i class="ri-chat-1-line" aria-hidden="true"></i></span>
+            <span>Ask a Quick Question</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Gallery -->
+    <section id="gallery" class="section-xl" style="background: var(--brand-secondary);" aria-label="Gallery">
+      <div class="container">
+        <div class="columns is-variable is-7 is-vcentered">
+          <div class="column is-5" data-aos="fade-up">
+            <h2 class="title is-2">A peek at the vibe</h2>
+            <p class="soft-muted" style="font-size:1.08rem; line-height:1.75;">
+              Clean lines, inviting spaces, and garden moments that feel joyful—not fussy.
+              If you’re after a polished look with a friendly touch, this is the direction.
+            </p>
+
+            <div class="lift-card p-5 mt-5">
+              <div class="is-flex is-align-items-flex-start" style="gap:.85rem;">
+                <div class="service-icon" aria-hidden="true"><i class="ri-lightbulb-flash-line ri-lg"></i></div>
+                <div>
+                  <p class="has-text-weight-bold" style="margin-bottom:.35rem;">Not sure what to start with?</p>
+                  <p class="soft-muted" style="margin:0; line-height:1.7;">
+                    Tell us what you want the yard to feel like—and we’ll point you to the right mix of services.
+                  </p>
+                  <div class="buttons mt-4">
+                    <a class="button is-brand" href="#contact">
+                      <span class="icon"><i class="ri-leaf-line" aria-hidden="true"></i></span>
+                      <span>Get a Simple Plan</span>
+                    </a>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="column is-7" data-aos="fade-up" data-aos-delay="120">
+            <div class="gallery-grid">
+              <div class="gallery-tile">
+                <img src="https://res.cloudinary.com/dc7zm5vn6/image/upload/v1767964048/fcsuploads/photo-green-valley-landscaping-1767964049362-0.png" alt="Landscaping gallery photo 1">
+              </div>
+              <div class="gallery-tile">
+                <img src="https://res.cloudinary.com/dc7zm5vn6/image/upload/v1767964049/fcsuploads/photo-green-valley-landscaping-1767964050514-1.png" alt="Landscaping gallery photo 2">
+              </div>
+              <div class="gallery-tile">
+                <img src="https://res.cloudinary.com/dc7zm5vn6/image/upload/v1767964051/fcsuploads/photo-green-valley-landscaping-1767964051706-2.png" alt="Landscaping gallery photo 3">
+              </div>
+              <div class="gallery-tile">
+                <img src="https://res.cloudinary.com/dc7zm5vn6/image/upload/v1767964052/fcsuploads/photo-green-valley-landscaping-1767964053095-3.png" alt="Landscaping gallery photo 4">
+              </div>
+              <div class="gallery-tile">
+                <img src="https://res.cloudinary.com/dc7zm5vn6/image/upload/v1767964053/fcsuploads/photo-green-valley-landscaping-1767964054083-4.png" alt="Landscaping gallery photo 5">
+              </div>
+              <div class="gallery-tile">
+                <img src="https://res.cloudinary.com/dc7zm5vn6/image/upload/v1767964045/fcsuploads/photo-green-valley-landscaping-1767964046051-3.png" alt="Landscaping detail photo">
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section id="faq" class="section-xl" aria-label="Frequently asked questions">
+      <div class="container">
+        <div class="has-text-centered" data-aos="fade-up">
+          <h2 class="title is-2">FAQ</h2>
+          <p class="subtitle is-5 soft-muted" style="max-width: 70ch; margin: .75rem auto 0;">
+            Quick answers to help you choose the right next step.
+          </p>
+        </div>
+
+        <div class="columns is-variable is-5 mt-6">
+          <div class="column" data-aos="fade-up">
+            <details class="faq-item">
+              <summary class="faq-summary">
+                <span>Which services can I combine?</span>
+                <span class="chev" aria-hidden="true"><i class="ri-arrow-down-s-line ri-lg"></i></span>
+              </summary>
+              <div class="faq-body">
+                You can mix and match any of our services—lawn mowing, garden design, mulching, tree trimming,
+                patio installation, and snow removal—based on what your property needs this season.
+              </div>
+            </details>
+          </div>
+
+          <div class="column" data-aos="fade-up" data-aos-delay="80">
+            <details class="faq-item">
+              <summary class="faq-summary">
+                <span>Do you offer seasonal maintenance?</span>
+                <span class="chev" aria-hidden="true"><i class="ri-arrow-down-s-line ri-lg"></i></span>
+              </summary>
+              <div class="faq-body">
+                Yes—seasonal maintenance is part of our full-service approach. Hours may vary by season,
+                and we also provide snow removal when winter arrives.
+              </div>
+            </details>
+          </div>
+
+          <div class="column" data-aos="fade-up" data-aos-delay="160">
+            <details class="faq-item">
+              <summary class="faq-summary">
+                <span>How do I request a quote?</span>
+                <span class="chev" aria-hidden="true"><i class="ri-arrow-down-s-line ri-lg"></i></span>
+              </summary>
+              <div class="faq-body">
+                Use the contact section below to email us. Share your address, the services you’re interested in,
+                and any timing notes—then we’ll follow up with next steps.
+              </div>
+            </details>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact / CTA -->
+    <section id="contact" class="section-xl" aria-label="Contact">
+      <div class="container">
+        <div class="contact-shell">
+          <div class="columns is-variable is-7 is-vcentered m-0">
+            <div class="column is-6 p-6" data-aos="fade-up">
+              <p class="has-text-white has-text-weight-bold" style="letter-spacing:.02em; opacity:.92;">
+                Ready for a greener, cleaner, more welcoming yard?
+              </p>
+              <h2 class="title is-2 has-text-white" style="margin-top:.5rem; margin-bottom:.75rem;">
+                Contact Green Valley Landscaping
+              </h2>
+              <p class="has-text-white" style="opacity:.86; font-size:1.08rem; line-height:1.75;">
+                Email us for a quote request. If you already know what you want, include the services and any timing preferences.
+              </p>
+
+              <div class="columns is-multiline is-variable is-3 mt-5">
+                <div class="column is-12">
+                  <div class="contact-card">
+                    <p class="has-text-weight-bold has-text-white mb-2">
+                      <i class="ri-mail-line" aria-hidden="true"></i> Email
+                    </p>
+                    <p class="has-text-white" style="opacity:.92; margin:0;">
+                      <a href="mailto:robert@greenvalleydemo.com">robert@greenvalleydemo.com</a>
+                    </p>
+                  </div>
+                </div>
+
+                <div class="column is-12">
+                  <div class="contact-card">
+                    <p class="has-text-weight-bold has-text-white mb-2">
+                      <i class="ri-map-pin-2-line" aria-hidden="true"></i> Address
+                    </p>
+                    <p class="has-text-white" style="opacity:.92; margin:0;">
+                      789 Willow Street, Hoboken, NJ 07030
+                    </p>
+                    <p class="has-text-white mt-2" style="opacity:.86; margin-bottom:0;">
+                      <a href="https://www.google.com/maps?q=789+Willow+Street,+Hoboken,+NJ+07030" target="_blank" rel="noopener noreferrer">
+                        Open in Google Maps
+                      </a>
+                    </p>
+                  </div>
+                </div>
+
+                <div class="column is-12">
+                  <div class="contact-card">
+                    <p class="has-text-weight-bold has-text-white mb-2">
+                      <i class="ri-time-line" aria-hidden="true"></i> Hours
+                    </p>
+                    <p class="has-text-white" style="opacity:.92; margin:0;">
+                      Monday–Friday: 7:00am–5:00pm<br>
+                      Saturday: 8:00am–3:00pm<br>
+                      Sunday: Closed<br>
+                      <span style="opacity:.86;">Seasonal hours may vary</span>
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="column is-6 p-6" data-aos="fade-up" data-aos-delay="120">
+              <div class="lift-card p-5" style="border-radius: calc(var(--radius) + 6px);">
+                <h3 class="title is-4" style="margin-bottom:.25rem;">Quote request (email)</h3>
+                <p class="soft-muted" style="margin-top:0; line-height:1.65;">
+                  Fill this out and tap “Compose Email.” No login, no portal—just a clean start.
+                </p>
+
+                <div class="field mt-4">
+                  <label class="label">Name</label>
+                  <div class="control has-icons-left">
+                    <input id="c_name" class="input" type="text" placeholder="Your name" autocomplete="name">
+                    <span class="icon is-left" aria-hidden="true"><i class="ri-user-3-line"></i></span>
+                  </div>
+                </div>
+
+                <div class="field">
+                  <label class="label">Address</label>
+                  <div class="control has-icons-left">
+                    <input id="c_address" class="input" type="text" placeholder="Service address" autocomplete="street-address">
+                    <span class="icon is-left" aria-hidden="true"><i class="ri-map-pin-line"></i></span>
+                  </div>
+                </div>
+
+                <div class="field">
+                  <label class="label">Services</label>
+                  <div class="control has-icons-left">
+                    <div class="select is-fullwidth">
+                      <select id="c_service" aria-label="Select a service">
+                        <option value="Lawn Mowing">Lawn Mowing</option>
+                        <option value="Garden Design">Garden Design</option>
+                        <option value="Mulching">Mulching</option>
+                        <option value="Tree Trimming">Tree Trimming</option>
+                        <option value="Patio Installation">Patio Installation</option>
+                        <option value="Snow Removal">Snow Removal</option>
+                        <option value="Not sure—please advise">Not sure—please advise</option>
+                      </select>
+                    </div>
+                    <span class="icon is-left" aria-hidden="true"><i class="ri-leaf-line"></i></span>
+                  </div>
+                </div>
+
+                <div class="field">
+                  <label class="label">Message</label>
+                  <div class="control">
+                    <textarea id="c_message" class="textarea" rows="4" placeholder="Tell us what you're aiming for (e.g., tidy weekly mowing, refresh beds with mulch, new patio space, seasonal maintenance)."></textarea>
+                  </div>
+                </div>
+
+                <div class="buttons mt-5">
+                  <a id="composeEmail" class="button is-brand is-fullwidth" href="mailto:robert@greenvalleydemo.com">
+                    <span class="icon"><i class="ri-mail-add-line" aria-hidden="true"></i></span>
+                    <span>Compose Email</span>
+                  </a>
+                </div>
+
+                <div class="content mt-4">
+                  <p class="soft-muted" style="font-size:.98rem; line-height:1.65;">
+                    Prefer maps? <a href="https://www.google.com/maps?q=789+Willow+Street,+Hoboken,+NJ+07030" target="_blank" rel="noopener noreferrer">Get directions</a>.
+                  </p>
+                </div>
+              </div>
+
+              <div class="mt-5">
+                <div class="image-frame" style="height: 220px;">
+                  <img src="https://res.cloudinary.com/dc7zm5vn6/image/upload/v1767964046/fcsuploads/photo-green-valley-landscaping-1767964047239-4.png" alt="Landscaping detail image">
+                  <div class="sheen" aria-hidden="true"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div style="background: rgba(255,255,255,.06); border-top: 1px solid rgba(255,255,255,.10); padding: 1.25rem 1.5rem;">
+            <div class="container">
+              <div class="columns is-variable is-3 is-vcentered">
+                <div class="column is-8">
+                  <p class="has-text-white" style="opacity:.88; margin:0;">
+                    Serving Hoboken, NJ and surrounding areas in New Jersey.
+                  </p>
+                </div>
+                <div class="column is-4 has-text-right-desktop">
+                  <a class="button is-ghost" href="#top" aria-label="Back to top">
+                    <span class="icon"><i class="ri-arrow-up-line" aria-hidden="true"></i></span>
+                    <span>Back to top</span>
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer" aria-label="Footer">
+    <div class="container">
+      <div class="columns is-variable is-6">
+        <div class="column is-5">
+          <div class="is-flex is-align-items-center" style="gap:.75rem;">
+            <img src="https://res.cloudinary.com/dc7zm5vn6/image/upload/v1767964038/fcsuploads/photo-green-valley-landscaping-1767964037240-0.png" alt="Green Valley Landscaping logo" style="height:44px; width:auto; background: rgba(255,255,255,.92); padding:.35rem .5rem; border-radius: 12px;">
+            <div>
+              <p class="has-text-white has-text-weight-bold" style="margin:0; font-family:Merriweather, Georgia, serif;">Green Valley Landscaping</p>
+              <p style="margin:0; opacity:.78;">Full-service landscaping in Hoboken, NJ</p>
+            </div>
+          </div>
+
+          <div class="divider"></div>
+
+          <p style="opacity:.82; line-height:1.7; margin-bottom: .85rem;">
+            Lawn care, garden design, hardscaping, and seasonal maintenance—crafted with a friendly touch and a clean finish.
+          </p>
+
+          <p style="opacity:.82; margin:0;">
+            <i class="ri-map-pin-2-line" aria-hidden="true"></i>
+            789 Willow Street, Hoboken, NJ 07030
+          </p>
+          <p style="opacity:.82; margin-top:.35rem;">
+            <i class="ri-mail-line" aria-hidden="true"></i>
+            <a href="mailto:robert@greenvalleydemo.com">robert@greenvalleydemo.com</a>
+          </p>
+          <p style="opacity:.72; margin-top:.85rem;">
+            License #: <span style="opacity:.9;">N/A</span>
+          </p>
+        </div>
+
+        <div class="column is-3">
+          <p class="has-text-white has-text-weight-bold">Explore</p>
+          <ul style="margin-top:.75rem; line-height:2;">
+            <li><a href="#services">Services</a></li>
+            <li><a href="#about">Why Us</a></li>
+            <li><a href="#reviews">Reviews</a></li>
+            <li><a href="#gallery">Gallery</a></li>
+            <li><a href="#faq">FAQ</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </div>
+
+        <div class="column is-4">
+          <p class="has-text-white has-text-weight-bold">Hours</p>
+          <div class="content" style="opacity:.84; margin-top:.75rem;">
+            <p>
+              Monday–Friday: 7:00am–5:00pm<br>
+              Saturday: 8:00am–3:00pm<br>
+              Sunday: Closed<br>
+              <span style="opacity:.78;">Seasonal hours may vary</span>
+            </p>
+          </div>
+
+          <div class="buttons mt-5">
+            <a class="button is-brand" href="#contact">
+              <span class="icon"><i class="ri-quill-pen-line" aria-hidden="true"></i></span>
+              <span>Request a Quote</span>
+            </a>
+            <a class="button is-outline-brand" href="mailto:robert@greenvalleydemo.com">
+              <span class="icon"><i class="ri-mail-send-line" aria-hidden="true"></i></span>
+              <span>Email</span>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <div class="divider"></div>
+
+      <div class="columns is-vcentered is-variable is-4">
+        <div class="column">
+          <p style="margin:0; opacity:.78;">
+            © <span id="year"></span> Green Valley Landscaping. All rights reserved.
+          </p>
+        </div>
+        <div class="column has-text-right-desktop">
+          <p style="margin:0; opacity:.72;">
+            Built for clarity, accessibility, and a premium feel.
+          </p>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    // AOS init (required)
+    AOS.init({duration: 800, once: true});
+
+    // Bulma navbar burger toggle (required)
+    document.addEventListener('DOMContentLoaded', () => {
+      const burgers = Array.prototype.slice.call(document.querySelectorAll('.navbar-burger'), 0);
+      burgers.forEach(burger => {
+        burger.addEventListener('click', () => {
+          const targetId = burger.dataset.target;
+          const target = document.getElementById(targetId);
+          burger.classList.toggle('is-active');
+          target.classList.toggle('is-active');
+          burger.setAttribute('aria-expanded', burger.classList.contains('is-active') ? 'true' : 'false');
+        });
+      });
+
+      // Close mobile menu on nav click
+      document.querySelectorAll('.navbar-menu a.navbar-item').forEach(link => {
+        link.addEventListener('click', () => {
+          const menu = document.getElementById('navMenu');
+          const burger = document.querySelector('.navbar-burger');
+          if (menu.classList.contains('is-active')) {
+            menu.classList.remove('is-active');
+            burger.classList.remove('is-active');
+            burger.setAttribute('aria-expanded', 'false');
+          }
+        });
+      });
+
+      // Compose mailto with form values (mailto only, no backend)
+      const btn = document.getElementById('composeEmail');
+      const name = document.getElementById('c_name');
+      const address = document.getElementById('c_address');
+      const service = document.getElementById('c_service');
+      const message = document.getElementById('c_message');
+
+      const buildMailto = () => {
+        const subject = `Quote Request — ${service.value}`;
+        const lines = [
+          `Name: ${name.value || ''}`,
+          `Address: ${address.value || ''}`,
+          `Service(s): ${service.value || ''}`,
+          ``,
+          `Details:`,
+          `${message.value || ''}`,
+          ``,
+          `Hours noted: Monday–Friday 7:00am–5:00pm; Saturday 8:00am–3:00pm; Sunday Closed (Seasonal hours may vary).`
+        ];
+        const body = lines.join('\n');
+        const href = `mailto:robert@greenvalleydemo.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+        btn.setAttribute('href', href);
+      };
+
+      [name, address, service, message].forEach(el => el.addEventListener('input', buildMailto));
+      buildMailto();
+
+      // Footer year
+      document.getElementById('year').textContent = new Date().getFullYear();
+    });
+  </script>
+</body>
+</html>
